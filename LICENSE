@@ -1,0 +1,73 @@
+LICENCJA „TYLKO DO WGLĄDU” (wersja 1.0)
+
+Copyright (c) 2026 TheSmOLlix. Wszelkie prawa zastrzeżone.
+
+Licencja dotyczy programu „Dziennik”, w tym jego niepublicznego kodu źródłowego,
+oraz opisu, grafik i pozostałych plików w tym repozytorium (dalej łącznie
+„Program”). Pliki w tym repozytorium są udostępnione publicznie wyłącznie po to,
+żeby można było się z nimi zapoznać. Kod źródłowy nie jest tu udostępniany.
+To nie jest licencja open source.
+
+1. Co wolno bez pytania
+   Wolno przeglądać i czytać to repozytorium w serwisie GitHub oraz korzystać z niego
+   w zakresie, na jaki regulamin GitHuba zezwala użytkownikom wobec publicznych
+   repozytoriów (oglądanie i tworzenie forków w obrębie samego serwisu).
+   Taki fork nie daje żadnych dalszych praw do Programu.
+
+2. Czego nie wolno bez pisemnej zgody autora
+   a) uruchamiać, instalować ani wdrażać Programu lub jego części, także
+      prywatnie, w szkole lub na własne potrzeby;
+   b) kopiować, zmieniać, tłumaczyć, rozpowszechniać, udostępniać, sprzedawać
+      ani udzielać sublicencji na Program lub jego części;
+   c) włączać kodu lub projektu graficznego do innych programów i usług ani
+      tworzyć na ich podstawie utworów zależnych;
+   d) używać Programu do trenowania lub dostrajania modeli uczenia maszynowego;
+   e) usuwać lub zmieniać informacji o autorze i tej licencji.
+
+3. Zgoda
+   Zgoda musi być udzielona przez autora na piśmie (wystarczy wiadomość lub
+   odpowiedź w zgłoszeniu na GitHubie), wskazywać osobę lub instytucję oraz
+   dozwolony zakres użycia. Brak odpowiedzi nie jest zgodą.
+
+4. Propozycje zmian
+   Przesyłając zmianę (np. pull request), oświadczasz, że masz do niej prawa,
+   i udzielasz autorowi niewyłącznej, bezpłatnej, nieograniczonej czasowo
+   i terytorialnie licencji na korzystanie z niej, modyfikowanie jej
+   i rozpowszechnianie w ramach Programu, z prawem udzielania sublicencji.
+
+5. Elementy innych autorów
+   Użyte biblioteki oraz krój pisma Atkinson Hyperlegible Next
+   (licencje/FONT-LICENSE.txt, SIL Open Font License 1.1) pozostają na swoich
+   własnych licencjach. Niniejsza licencja ich nie ogranicza.
+
+6. Dozwolony użytek
+   Licencja nie ogranicza praw, których zgodnie z obowiązującymi przepisami nie
+   można wyłączyć, w tym dozwolonego użytku i prawa cytatu.
+
+7. Brak gwarancji
+   Program jest udostępniony w stanie, w jakim się znajduje, bez jakichkolwiek
+   gwarancji. W najszerszym zakresie dozwolonym przez prawo autor nie odpowiada
+   za szkody wynikłe z korzystania z Programu.
+
+8. Naruszenie
+   Korzystanie z Programu poza zakresem punktu 1 bez zgody autora stanowi
+   naruszenie praw autorskich.
+
+Wiążąca jest wersja polska. Tekst angielski poniżej ma charakter pomocniczy.
+
+------------------------------------------------------------------------------
+
+"VIEW ONLY" LICENSE (version 1.0) - convenience translation
+
+Copyright (c) 2026 TheSmOLlix. All rights reserved.
+
+This license covers the "Dziennik" software, including its non-public source
+code, and the files in this repository. The repository is published for viewing
+only and does not contain the source code. It is not open source. You may view and read it on GitHub and exercise the rights GitHub's Terms of Service
+grant to users of public repositories (viewing, and forking within GitHub).
+Without the author's prior written permission you may not run, install, deploy,
+copy, modify, distribute, sell or sublicense it or any part of it, include it
+in other works, or use it to train machine learning models. Third-party
+libraries and the bundled font remain under their own licenses. Rights that
+cannot be excluded by applicable law are unaffected. Provided "as is", without
+warranty of any kind.
