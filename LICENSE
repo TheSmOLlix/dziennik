@@ -36,8 +36,9 @@ To nie jest licencja open source.
    i rozpowszechnianie w ramach Programu, z prawem udzielania sublicencji.
 
 5. Elementy innych autorów
-   Użyte biblioteki oraz krój pisma Atkinson Hyperlegible Next
-   (licencje/FONT-LICENSE.txt, SIL Open Font License 1.1) pozostają na swoich
+   Użyte biblioteki, krój pisma Atkinson Hyperlegible Next
+   (licencje/FONT-LICENSE.txt, SIL Open Font License 1.1) oraz ikony Material
+   Symbols (licencje/ICONS-LICENSE.txt, Apache License 2.0) pozostają na swoich
    własnych licencjach. Niniejsza licencja ich nie ogranicza.
 
 6. Dozwolony użytek
@@ -68,6 +69,6 @@ grant to users of public repositories (viewing, and forking within GitHub).
 Without the author's prior written permission you may not run, install, deploy,
 copy, modify, distribute, sell or sublicense it or any part of it, include it
 in other works, or use it to train machine learning models. Third-party
-libraries and the bundled font remain under their own licenses. Rights that
+libraries, the bundled font and icons remain under their own licenses. Rights that
 cannot be excluded by applicable law are unaffected. Provided "as is", without
 warranty of any kind.
